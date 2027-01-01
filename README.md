@@ -26,18 +26,33 @@ BCA graduate, MCA student (2025–2027). I build Django + DRF web apps with Post
 
 ---
 
+## 🌐 Live projects
+
+> Hosted on Render's free plan — the first load after inactivity can take 30–60 seconds to wake up.
+
+| Live app | Link |
+|---|---|
+| GomboTech Portfolio | [gombotech-portfolio.onrender.com](https://gombotech-portfolio.onrender.com) |
+| Lemon Code | [lemon-code.onrender.com](https://lemon-code.onrender.com) |
+| Lemon ERP | [lemon-erp-eicm.onrender.com](https://lemon-erp-eicm.onrender.com) |
+| TodoFlow | [todoflow-3gy8.onrender.com](https://todoflow-3gy8.onrender.com) |
+| AI Resume Analyzer | [resume-analyzer-x8wz.onrender.com](https://resume-analyzer-x8wz.onrender.com) |
+| AI Customer Support Chatbot | [chatbot-z3rd.onrender.com](https://chatbot-z3rd.onrender.com) |
+
+---
+
 ## 🚀 Featured projects
 
-| Project | What it does | Stack |
-|---|---|---|
-| **[Lemon Code](https://github.com/anandgombo/lemon-code)** | AI-powered developer collaboration and project management SaaS — boards, sprints, GitHub OAuth, AI assistant, email flows | Django 5, DRF, Celery, Redis, PostgreSQL, Bootstrap 5 |
-| **[Lemon ERP](https://github.com/anandgombo/lemon-erp)** | Modular ERP covering Finance, Procurement, Inventory, Sales and Manufacturing | Django, DRF, Bootstrap 5, Chart.js |
-| **[GomboTech Portfolio](https://github.com/anandgombo/gombotech-portfolio)** | My personal portfolio site — [**live demo**](https://gombotech-portfolio.onrender.com) | Django 5.2, DRF, PostgreSQL, SEO |
-| **[AI Customer Support Chatbot](https://github.com/anandgombo/AI-Customer-Support-Chatbot-project)** | Support chatbot that answers from FAQs via semantic similarity and falls back to an LLM | Django REST, FastAPI, sentence-transformers, OpenAI |
-| **[AI Resume Analyzer](https://github.com/anandgombo/AI-Resume-Analyzer)** | Upload a PDF/DOCX resume, extract text, detect skills and get a weighted 0–100 score | Django 4.2, FastAPI, pdfminer.six, python-docx |
-| **[Binance Futures Trading Bot](https://github.com/anandgombo/binance-futures-trading-bot)** | CLI bot for the Binance Futures Testnet — MARKET/LIMIT BUY/SELL orders with validation and logging | Python, python-binance |
-| **[TodoFlow](https://github.com/anandgombo/deployeemnet)** | Django TODO app with user auth, per-user CRUD and Azure App Service deployment | Django, Bootstrap 5, Azure App Service |
-| **[CODSOFT Python Internship](https://github.com/anandgombo/codsoft)** | Five tkinter GUI apps: To-Do List, Calculator, Password Generator, Rock-Paper-Scissors, Contact Book | Python, tkinter |
+| Project | What it does | Stack | Live |
+|---|---|---|---|
+| **[Lemon Code](https://github.com/anandgombo/lemon-code)** | AI-powered developer collaboration and project management SaaS — boards, sprints, GitHub OAuth, AI assistant, email flows | Django 5, DRF, Celery, Redis, PostgreSQL, Bootstrap 5 | [Demo](https://lemon-code.onrender.com) |
+| **[Lemon ERP](https://github.com/anandgombo/lemon-erp)** | Modular ERP covering Finance, Procurement, Inventory, Sales and Manufacturing | Django, DRF, Bootstrap 5, Chart.js | [Demo](https://lemon-erp-eicm.onrender.com) |
+| **[GomboTech Portfolio](https://github.com/anandgombo/gombotech-portfolio)** | My personal portfolio site | Django 5.2, DRF, PostgreSQL, SEO | [Demo](https://gombotech-portfolio.onrender.com) |
+| **[AI Customer Support Chatbot](https://github.com/anandgombo/AI-Customer-Support-Chatbot-project)** | Support chatbot that answers from FAQs via semantic similarity and falls back to an LLM | Django REST, FastAPI, sentence-transformers, OpenAI | [Demo](https://chatbot-z3rd.onrender.com) |
+| **[AI Resume Analyzer](https://github.com/anandgombo/AI-Resume-Analyzer)** | Upload a PDF/DOCX resume, extract text, detect skills and get a weighted 0–100 score | Django 4.2, FastAPI, pdfminer.six, python-docx | [Demo](https://resume-analyzer-x8wz.onrender.com) |
+| **[TodoFlow](https://github.com/anandgombo/deployeemnet)** | Django TODO app with user auth, per-user CRUD and Azure App Service deployment | Django, Bootstrap 5, Azure App Service | [Demo](https://todoflow-3gy8.onrender.com) |
+| **[Binance Futures Trading Bot](https://github.com/anandgombo/binance-futures-trading-bot)** | CLI bot for the Binance Futures Testnet — MARKET/LIMIT BUY/SELL orders with validation and logging | Python, python-binance | CLI only |
+| **[CODSOFT Python Internship](https://github.com/anandgombo/codsoft)** | Five tkinter GUI apps: To-Do List, Calculator, Password Generator, Rock-Paper-Scissors, Contact Book | Python, tkinter | Desktop GUI |
 
 ---
 
