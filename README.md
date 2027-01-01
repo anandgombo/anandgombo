@@ -28,7 +28,7 @@ BCA graduate, MCA student (2025–2027). I build Django + DRF web apps with Post
 
 ## 🌐 Live projects
 
-> Hosted on Render's free plan — the first load after inactivity can take 30–60 seconds to wake up.
+> Hosted on Render's free plan — a sleeping service takes 1–3 minutes to wake up, and the first request while it boots can show Render's gateway error. The [portfolio](https://gombotech-portfolio.onrender.com) opens each live demo through a small status check and tells you when the demo server is still starting up, so give it a minute and reload.
 
 | Live app | Link | Demo login |
 |---|---|---|
