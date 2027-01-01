@@ -1,0 +1,54 @@
+# Hi, I'm Anand Jaiswal 👋
+
+**Python Django Developer | Microsoft Dynamics 365 F&O | ERP Developer**
+
+BCA graduate, MCA student (2025–2027). I build Django + DRF web apps with PostgreSQL, REST APIs and AI integrations.
+
+- 🌐 **Portfolio:** [gombotech-portfolio.onrender.com](https://gombotech-portfolio.onrender.com)
+- 💼 **LinkedIn:** [anand-jaiswal-a79aa6338](https://www.linkedin.com/in/anand-jaiswal-a79aa6338/)
+- 🎓 **Microsoft Learn:** [anandjaiswal-7283](https://learn.microsoft.com/en-us/users/anandjaiswal-7283/)
+- 📫 **Email:** [anandjais7530@gmail.com](mailto:anandjais7530@gmail.com)
+
+---
+
+## 🛠️ Tech stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Django REST](https://img.shields.io/badge/DRF-A30000?style=for-the-badge&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+## 🚀 Featured projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| **[Lemon Code](https://github.com/anandgombo/lemon-code)** | AI-powered developer collaboration and project management SaaS — boards, sprints, GitHub OAuth, AI assistant, email flows | Django 5, DRF, Celery, Redis, PostgreSQL, Bootstrap 5 |
+| **[Lemon ERP](https://github.com/anandgombo/lemon-erp)** | Modular ERP covering Finance, Procurement, Inventory, Sales and Manufacturing | Django, DRF, Bootstrap 5, Chart.js |
+| **[GomboTech Portfolio](https://github.com/anandgombo/gombotech-portfolio)** | My personal portfolio site — [**live demo**](https://gombotech-portfolio.onrender.com) | Django 5.2, DRF, PostgreSQL, SEO |
+| **[AI Customer Support Chatbot](https://github.com/anandgombo/AI-Customer-Support-Chatbot-project)** | Support chatbot that answers from FAQs via semantic similarity and falls back to an LLM | Django REST, FastAPI, sentence-transformers, OpenAI |
+| **[AI Resume Analyzer](https://github.com/anandgombo/AI-Resume-Analyzer)** | Upload a PDF/DOCX resume, extract text, detect skills and get a weighted 0–100 score | Django 4.2, FastAPI, pdfminer.six, python-docx |
+| **[Binance Futures Trading Bot](https://github.com/anandgombo/binance-futures-trading-bot)** | CLI bot for the Binance Futures Testnet — MARKET/LIMIT BUY/SELL orders with validation and logging | Python, python-binance |
+| **[TodoFlow](https://github.com/anandgombo/deployeemnet)** | Django TODO app with user auth, per-user CRUD and Azure App Service deployment | Django, Bootstrap 5, Azure App Service |
+| **[CODSOFT Python Internship](https://github.com/anandgombo/codsoft)** | Five tkinter GUI apps: To-Do List, Calculator, Password Generator, Rock-Paper-Scissors, Contact Book | Python, tkinter |
+
+---
+
+## 📊 GitHub stats
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=anandgombo&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight)
+
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=anandgombo&layout=compact&theme=tokyonight)
+
+---
+
+## 📫 Connect with me
+
+[Portfolio](https://gombotech-portfolio.onrender.com) · [LinkedIn](https://www.linkedin.com/in/anand-jaiswal-a79aa6338/) · [Microsoft Learn](https://learn.microsoft.com/en-us/users/anandjaiswal-7283/) · [Email](mailto:anandjais7530@gmail.com)
