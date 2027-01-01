@@ -30,14 +30,16 @@ BCA graduate, MCA student (2025–2027). I build Django + DRF web apps with Post
 
 > Hosted on Render's free plan — the first load after inactivity can take 30–60 seconds to wake up.
 
-| Live app | Link |
-|---|---|
-| GomboTech Portfolio | [gombotech-portfolio.onrender.com](https://gombotech-portfolio.onrender.com) |
-| Lemon Code | [lemon-code.onrender.com](https://lemon-code.onrender.com) |
-| Lemon ERP | [lemon-erp-eicm.onrender.com](https://lemon-erp-eicm.onrender.com) |
-| TodoFlow | [todoflow-3gy8.onrender.com](https://todoflow-3gy8.onrender.com) |
-| AI Resume Analyzer | [resume-analyzer-x8wz.onrender.com](https://resume-analyzer-x8wz.onrender.com) |
-| AI Customer Support Chatbot | [chatbot-z3rd.onrender.com](https://chatbot-z3rd.onrender.com) |
+| Live app | Link | Demo login |
+|---|---|---|
+| GomboTech Portfolio | [gombotech-portfolio.onrender.com](https://gombotech-portfolio.onrender.com) | No login needed |
+| Lemon Code | [lemon-code.onrender.com](https://lemon-code.onrender.com) | `admin` / `Lemon-Demo-KMSJPEAf` |
+| Lemon ERP | [lemon-erp-v2.onrender.com](https://lemon-erp-v2.onrender.com) | `admin` / `LemonERP@2026` |
+| TodoFlow | [todoflow-3gy8.onrender.com](https://todoflow-3gy8.onrender.com) | `demo` / `TodoFlow@2026` |
+| AI Resume Analyzer | [resume-analyzer-x8wz.onrender.com](https://resume-analyzer-x8wz.onrender.com) | No login needed |
+| AI Customer Support Chatbot | [chatbot-z3rd.onrender.com](https://chatbot-z3rd.onrender.com) | No login needed |
+
+> Demo accounts are throwaway logins seeded by each project for public testing - please do not save private data.
 
 ---
 
@@ -46,7 +48,7 @@ BCA graduate, MCA student (2025–2027). I build Django + DRF web apps with Post
 | Project | What it does | Stack | Live |
 |---|---|---|---|
 | **[Lemon Code](https://github.com/anandgombo/lemon-code)** | AI-powered developer collaboration and project management SaaS — boards, sprints, GitHub OAuth, AI assistant, email flows | Django 5, DRF, Celery, Redis, PostgreSQL, Bootstrap 5 | [Demo](https://lemon-code.onrender.com) |
-| **[Lemon ERP](https://github.com/anandgombo/lemon-erp)** | Modular ERP covering Finance, Procurement, Inventory, Sales and Manufacturing | Django, DRF, Bootstrap 5, Chart.js | [Demo](https://lemon-erp-eicm.onrender.com) |
+| **[Lemon ERP](https://github.com/anandgombo/lemon-erp)** | Modular ERP covering Finance, Procurement, Inventory, Sales and Manufacturing | Django, DRF, Bootstrap 5, Chart.js | [Demo](https://lemon-erp-v2.onrender.com) |
 | **[GomboTech Portfolio](https://github.com/anandgombo/gombotech-portfolio)** | My personal portfolio site | Django 5.2, DRF, PostgreSQL, SEO | [Demo](https://gombotech-portfolio.onrender.com) |
 | **[AI Customer Support Chatbot](https://github.com/anandgombo/AI-Customer-Support-Chatbot-project)** | Support chatbot that answers from FAQs via semantic similarity and falls back to an LLM | Django REST, FastAPI, sentence-transformers, OpenAI | [Demo](https://chatbot-z3rd.onrender.com) |
 | **[AI Resume Analyzer](https://github.com/anandgombo/AI-Resume-Analyzer)** | Upload a PDF/DOCX resume, extract text, detect skills and get a weighted 0–100 score | Django 4.2, FastAPI, pdfminer.six, python-docx | [Demo](https://resume-analyzer-x8wz.onrender.com) |
